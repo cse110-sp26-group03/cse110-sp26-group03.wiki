@@ -16,6 +16,8 @@
     *  [`mt clear`](mt-clear)
     *  [`mt sync`](mt-sync)
     *  [`mt migrate`](mt-migrate)
+    *  ... (reorganize as needed)
+
 
 ## Development
 
