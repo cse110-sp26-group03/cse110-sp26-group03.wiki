@@ -1,11 +1,1 @@
-Architecture
-
-Why JSONL?
-
-Why Git?
-
-How issue IDs work
-
-Data model
-
-(basically core ADR things, anything that a new developer would need to know to jump in)
+Short little intro, maybe some key ideas for a quick ref sheet but tell them to focus on reading through all the dev guide before adding anything at all. 
