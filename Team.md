@@ -20,7 +20,7 @@ linkedin/email
 
 ### example name
 
-**Major:** Computer Science
+_role_
 
 who i am and here's what i am studying. i am from this, i enjoy X, i like to do Y
 
