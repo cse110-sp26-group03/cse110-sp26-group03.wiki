@@ -1,9 +1,18 @@
-for each command type:
+for this page:
 
-What it does
+quick cheatsheet, little notes. direct to each command page for more details
 
-Example
 
-Expected output
 
-other notes
+
+for each command:
+
+(include this in each command's page)
+
+## What it does
+
+## Example(s)
+
+## Expected output
+
+## Other Notes (if applicable)
