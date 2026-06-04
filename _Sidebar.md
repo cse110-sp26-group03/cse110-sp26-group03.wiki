@@ -7,11 +7,23 @@
 
 ## User Documentation
 
-* [User Guide](User-Guide)
+*  [User Guide](User-Guide)
+    *  [`mt init`](mt-init)
+    *  [`mt create`](mt-create)
+    *  [`mt update`](mt-update)
+    *  [`mt close`](mt-close)
+    *  [`mt delete`](mt-delete)
+    *  [`mt clear`](mt-clear)
+    *  [`mt sync`](mt-sync)
+    *  [`mt migrate`](mt-migrate)
 
 ## Development
 
 * [Developer Guide](Developer-Guide)
+    *  [Before You Get Started](Before-You-Get-Started)
+    *  [Frontend](Frontend)
+    *  [Backend](Backend)
+    *  [CI/CD](CI/CD)
 
 ## Project Information
 
