@@ -33,3 +33,5 @@
 
 * [Repository Home](https://github.com/cse110-sp26-group03/cse110-sp26-group03) 
 * [Latest Release](https://www.npmjs.com/package/manta-it)
+
+---
