@@ -15,15 +15,3 @@ ex:
 // use type is like whatever you want idk or just remove it
 
 ---
-
-for each command:
-
-(include this in each command's page)
-
-## What it does
-
-## Example(s)
-
-## Expected output
-
-## Other Notes (if applicable)
