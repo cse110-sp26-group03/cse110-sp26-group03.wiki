@@ -4,17 +4,17 @@ short sell
 
 ## Quick Links
 
-quick setup guide
+[quick setup guide](Installation-&-Setup)
 
-github repository
+[github repository](https://github.com/cse110-sp26-group03/cse110-sp26-group03)
 
-npm: manta-it
+[npm: manta-it](https://www.npmjs.com/package/manta-it)
 
 ## Why Manta?
 
-couple key reasons, key features (ex: locally stored, simplified cli interface, AI-agent compatible, beads migration)
+couple key reasons, key features, short blurb (ex: locally stored, simplified cli interface, AI-agent compatible, beads migration)
 
-## Documentation guide:
+## Documentation Guide
 
 for more details on how to use manta, check out our [user guide](user-guide)!
 
