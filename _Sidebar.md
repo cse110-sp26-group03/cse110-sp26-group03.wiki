@@ -21,6 +21,5 @@
 
 ### Quick Links
 
-* Repository Home
-* Latest Release
-* Issue Tracker
+* Repository Home (repo link)
+* Latest Release (npm website)
