@@ -8,7 +8,7 @@
 
 ## CD
 
-### versoning
+### versioning
 
 ### automatic publishes 
 
