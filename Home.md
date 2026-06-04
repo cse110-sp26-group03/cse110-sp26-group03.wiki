@@ -16,9 +16,9 @@ couple key reasons, key features (ex: locally stored, simplified cli interface, 
 
 ## Documentation guide:
 
-user guide
+for users, check out our [guide](user-guide)!
 
-new developer onboarding
+for new developers (welcome to the team!) read through the [new developer onboarding]
 
 ## Team
 
