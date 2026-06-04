@@ -1,35 +1,238 @@
+StringRays is a team of 11 student developers assigned by CSE 110 and brought together by our shared passion for building robust, well-engineered software. Thank you for checking out **Manta**!
 
-for each:
-
-headshot
-
-major
-
-short blurb 
-
-what you worked on
-
-linkedin/email
+***
 
 <table>
+
 <tr>
-<td width="200">
-<img src="images/member1.jpg" width="150">
+<td width="200" valign="center">
+<img src="https://github.com/user-attachments/assets/6f7a5e2e-6b03-44de-a62f-83a5e7da202b" width="200">
 </td>
-<td>
+<td valign="top">
 
-### example name
+### Angel Wan
 
-_role_
+_Co-Lead_
 
-who i am and here's what i am studying. i am from this, i enjoy X, i like to do Y
+I am currently studying Computer Science at UCSD with a minor in Marketing. I'm most interested in branding and computer-human interactions. My favorite part of being on this project was learning how to lead a team in Agile development and overall help support the team in coming together and producing something that we are all passionate about! 
 
 Worked on:
-- CLI implementation
-- Git integration
+- Github Administration, code reviews, team meetings, etc. 
+- Managed frontend team (assigned tasks + handled direction)
 
-LinkedIn: ... Github: ...
+[LinkedIn](https://www.linkedin.com/in/angel-wan-035a75380/) | [GitHub](https://github.com/19tangerines)
 
 </td>
 </tr>
+
+<tr>
+<td width="200" valign="top">
+<img src="images/member2.jpg" width="200">
+</td>
+<td valign="top">
+
+### Ori Chason
+
+_Co-Lead_
+
+Bio
+
+Worked on:
+- X
+- Y
+
+[LinkedIn]() | [GitHub]()
+
+</td>
+</tr>
+
+<tr>
+<td width="200" valign="top">
+<img src="images/member2.jpg" width="200">
+</td>
+<td valign="top">
+
+### Name
+
+_Role_
+
+Bio
+
+Worked on:
+- X
+- Y
+
+[LinkedIn]() | [GitHub]()
+
+</td>
+</tr>
+
+<tr>
+<td width="200" valign="top">
+<img src="images/member2.jpg" width="200">
+</td>
+<td valign="top">
+
+### Name
+
+_Role_
+
+Bio
+
+Worked on:
+- X
+- Y
+
+[LinkedIn]() | [GitHub]()
+
+</td>
+</tr>
+
+<tr>
+<td width="200" valign="top">
+<img src="images/member2.jpg" width="200">
+</td>
+<td valign="top">
+
+### Name
+
+_Role_
+
+Bio
+
+Worked on:
+- X
+- Y
+
+[LinkedIn]() | [GitHub]()
+
+</td>
+</tr>
+
+<tr>
+<td width="200" valign="top">
+<img src="images/member2.jpg" width="200">
+</td>
+<td valign="top">
+
+### Name
+
+_Role_
+
+Bio
+
+Worked on:
+- X
+- Y
+
+[LinkedIn]() | [GitHub]()
+
+</td>
+</tr>
+
+<tr>
+<td width="200" valign="top">
+<img src="images/member2.jpg" width="200">
+</td>
+<td valign="top">
+
+### Name
+
+_Role_
+
+Bio
+
+Worked on:
+- X
+- Y
+
+[LinkedIn]() | [GitHub]()
+
+</td>
+</tr>
+
+<tr>
+<td width="200" valign="top">
+<img src="images/member2.jpg" width="200">
+</td>
+<td valign="top">
+
+### Name
+
+_Role_
+
+Bio
+
+Worked on:
+- X
+- Y
+
+[LinkedIn]() | [GitHub]()
+
+</td>
+</tr>
+
+<tr>
+<td width="200" valign="top">
+<img src="images/member2.jpg" width="200">
+</td>
+<td valign="top">
+
+### Name
+
+_Role_
+
+Bio
+
+Worked on:
+- X
+- Y
+
+[LinkedIn]() | [GitHub]()
+
+</td>
+</tr>
+
+<tr>
+<td width="200" valign="top">
+<img src="images/member2.jpg" width="200">
+</td>
+<td valign="top">
+
+### Name
+
+_Role_
+
+Bio
+
+Worked on:
+- X
+- Y
+
+[LinkedIn]() | [GitHub]()
+
+</td>
+</tr>
+
+<tr>
+<td width="200" valign="top">
+<img src="images/member2.jpg" width="200">
+</td>
+<td valign="top">
+
+### Name
+
+_Role_
+
+Bio
+
+Worked on:
+- X
+- Y
+
+[LinkedIn]() | [GitHub]()
+
+</td>
+</tr>
+
 </table>
