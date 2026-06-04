@@ -16,7 +16,7 @@ couple key reasons, key features (ex: locally stored, simplified cli interface, 
 
 ## Documentation guide:
 
-for users, check out our [guide](user-guide)!
+for more details on how to use manta, check out our [user guide](user-guide)!
 
 for new developers (welcome to the team!) read through the [developer guide](Developer-Guide).
 
