@@ -28,6 +28,7 @@
 ## Project Information
 
 * [Team](Team)
+* [Photo Gallery](Photo-Gallery)
 
 ## Quick Links
 
