@@ -1,9 +1,9 @@
-here's how to set up manta: 
+Manta is a locally stored issue tracker that syncs with your team through GitHub. Here's how to set it up:
 
-Requirements
+## Requirements
 
-Installation
+## Installation
 
-First-time setup
+## First-time setup
 
-Troubleshooting
+## Troubleshooting
