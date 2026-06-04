@@ -10,3 +10,7 @@ separate branch --> appropriate commit message --> PR --> checks passed --> revi
 ## File Structure Overview
 
 here is where the image of the general file structure, just a quick overview so they know approximately which file does what. put more detail in the frontend/backend page, focus on the handoff/division of responsibility
+
+## Team Culture
+
+we value communication and collaboration. any worries or need for support, bring them up with the team! etcetc more stuff about team culture
