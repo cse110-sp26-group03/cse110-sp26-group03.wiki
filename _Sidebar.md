@@ -23,7 +23,7 @@
     *  [Before You Get Started](Before-You-Get-Started)
     *  [Frontend](Frontend)
     *  [Backend](Backend)
-    *  [CI/CD](CI/CD)
+    *  [CI/CD](CI-CD)
 
 ## Project Information
 
