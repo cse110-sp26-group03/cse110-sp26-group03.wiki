@@ -27,7 +27,7 @@ Worked on:
 
 <tr>
 <td width="200" valign="top">
-<img src="images/member2.jpg" width="200">
+<img src="https://media.licdn.com/dms/image/v2/D5603AQECdZZ1KzA8vA/profile-displayphoto-crop_800_800/B56Z4SeBoIJ0AI-/0/1778426325455?e=1782345600&v=beta&t=_yekCjcAvkUPSYa_67hsn1dQ9zKGHVPGezpPmO3CzOs" width="200">
 </td>
 <td valign="top">
 
@@ -35,13 +35,16 @@ Worked on:
 
 _Co-Lead_
 
-Bio
+I'm an undergrad at UCSD studying computer science with an emphasis on embedded systems. Co-leading Manta taught me that real innovation requires far more than technical skills — it takes effort, passion, and leadership, the kinds of things an AI-agent-driven world can't replace. In under 10 weeks, our team hit every goal we set: a fully functional, end-to-end product that's ready to ship, supported by complete documentation. I'm genuinely proud of what we built.
 
 Worked on:
-- X
-- Y
+- Designed the backend storage architecture and wrote code for backend functionality
+- Wrote and designed ADRs for storage architecture, migration, issue ID generation, and syncing
+- Worked on the CI pipeline with my teammates
+- Facilitated small groups in documentation, testing, CI/CD, and architectural design
+- Facilitated standups and orchestrated weekly sprints, sprint reviews, and retrospectives with Angel
 
-[LinkedIn]() | [GitHub]()
+[LinkedIn](https://www.linkedin.com/in/orichason/) | [GitHub](https://github.com/orichason)
 
 </td>
 </tr>
