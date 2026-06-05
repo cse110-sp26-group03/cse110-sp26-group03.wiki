@@ -4,6 +4,8 @@ Manta is a local SQLite-powered issue tracker for AI assisted SWE workflows. The
 
 ## Responsibility Distribution 
 
+_subject to change_
+
 ### Frontend
 - takes, parses, validates all commands 
 - **fetches** from SQLite
