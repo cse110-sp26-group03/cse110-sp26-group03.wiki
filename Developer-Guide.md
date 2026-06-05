@@ -2,7 +2,7 @@ Hi new dev! **Please read through the entire Developer Guide as well as look thr
 
 Manta is a local SQLite-powered issue tracker for AI assisted SWE workflows. The core idea is that the CLI takes commands which store issues to a local SQLite database and logs those actions in a JSONL. This is the only file which is synced with GitHub, to allow for multi-person collaboration. 
 
-## Current Architecture 
+## Current Architecture Overview
 
 ![image](imagelink)
 
@@ -38,5 +38,9 @@ Please review the entire contribution guide, but here are a few key conventions 
 ### All changes must go through the following workflow:
 
 Related Issue (create one if DNE) -> Create Working Branch -> Make Commits Following Guidelines -> PR -> Pass ALL CI Tests -> Human Review + Approval -> Merge -> CD Passes (check Actions, CHANGELOG + npm release if applicable) -> Delete Branch
+
+## Team Culture
+
+We value communication and collaboration, and want to hear from everyone on the team. If there is anything you are confused, concerned, or curious about, bring it up in any team meeting or in Slack, or even directly reach out to someone for help! We are here to work together to make something we can all feel proud of. ⭐ 
 
 **READ THE REST OF THE DEV GUIDE BEFORE STARTING!!!**
