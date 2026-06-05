@@ -73,17 +73,17 @@ Worked on:
 </td>
 <td valign="top">
 
-### Name
+### Katie Ngo
 
-_Role_
+_Frontend & Documentation_
 
-Bio
+I am currently studying Mathematics-Computer Science at UCSD with a minor in Cognitive Science. My favorite part of this project was helping shape Manta from an early prototype into something the entire team is proud of. Along the way, I met amazing people and grew as a developer!
 
 Worked on:
-- X
-- Y
+- Frontend development across the CLI pipeline
+- Project documentation including architecture diagrams, MVP specifications, and an agent reference guide
 
-[LinkedIn]() | [GitHub]()
+[LinkedIn](https://www.linkedin.com/in/katieengo/) | [GitHub](https://github.com/kttngo)
 
 </td>
 </tr>
