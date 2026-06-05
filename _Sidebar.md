@@ -26,7 +26,6 @@
 ## Development
 
 * [Developer Guide](Developer-Guide)
-    *  [Before You Get Started](Before-You-Get-Started)
     *  [Frontend](Frontend)
     *  [Backend](Backend)
     *  [CI/CD](CI-CD)
