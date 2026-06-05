@@ -18,6 +18,8 @@
     *  [`mt migrate`](mt-migrate)
     *  ... (reorganize as needed)
 
+## Architecture
+* [Architecture Overview](Architecture)
 
 ## Development
 
