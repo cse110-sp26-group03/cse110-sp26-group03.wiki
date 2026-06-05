@@ -52,17 +52,17 @@ Worked on:
 </td>
 <td valign="top">
 
-### Name
+### Scottin Pham
 
-_Role_
+_Frontend & Team Coordinator_
 
-Bio
+I am currently studying Computer Science at UCSD. My favorite part of this project was learning that great software is built as much by the team as it is by the code. Like any team, we had our share of struggles but working through them and coming out stronger made developing Manta even more rewarding!
 
 Worked on:
-- X
-- Y
+- Bridged frontend and backend by implementing core CLI entry points and package setup
+- Kept the team aligned through meeting coordination, notes, attendance, and video production
 
-[LinkedIn]() | [GitHub]()
+[LinkedIn](https://www.linkedin.com/in/scottin/) | [GitHub](https://github.com/scottinp)
 
 </td>
 </tr>
