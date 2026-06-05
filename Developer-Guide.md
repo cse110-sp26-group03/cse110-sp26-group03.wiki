@@ -39,8 +39,9 @@ Please review the entire contribution guide, but here are a few key conventions 
 
 Related Issue (create one if DNE) -> Create Working Branch -> Make Commits Following Guidelines -> PR -> Pass ALL CI Tests -> Human Review + Approval -> Merge -> CD Passes (check Actions, CHANGELOG + npm release if applicable) -> Delete Branch
 
+**READ THE REST OF THE DEV GUIDE BEFORE STARTING!!!**
+
 ## Team Culture
 
 We value communication and collaboration, and want to hear from everyone on the team. If there is anything you are confused, concerned, or curious about, bring it up in any team meeting or in Slack, or even directly reach out to someone for help! We are here to work together to make something we can all feel proud of. ⭐ 
 
-**READ THE REST OF THE DEV GUIDE BEFORE STARTING!!!**
