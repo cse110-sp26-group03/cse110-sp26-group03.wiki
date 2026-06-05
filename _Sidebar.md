@@ -13,10 +13,12 @@
     *  [`mt update`](mt-update)
     *  [`mt close`](mt-close)
     *  [`mt delete`](mt-delete)
+    *  [`mt view`](mt-view)
     *  [`mt clear`](mt-clear)
     *  [`mt sync`](mt-sync)
     *  [`mt migrate`](mt-migrate)
-    *  ... (reorganize as needed)
+    *  [`mt version`](mt-version)
+    *  [`mt help`](mt-help)
 
 ## Architecture
 * [Architecture Overview](Architecture)
