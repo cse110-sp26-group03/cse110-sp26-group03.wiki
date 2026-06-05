@@ -1,6 +1,6 @@
 Hi new dev! **Please read through the entire Developer Guide as well as look through the repository before you get started.**
 
-Manta is a local SQLite-powered issue tracker for AI assisted SWE workflows. The core idea is that the CLI takes commands which store issues to a local SQLite database and logs those actions in a JSONL. This is the only file which is synced with GitHub, to allow for multi-person collaboration. See [[Architecture Overview]] for more details. 
+Manta is a local SQLite-powered issue tracker for AI assisted SWE workflows. The core idea is that the CLI takes commands which store issues to a local SQLite database and logs those actions in a JSONL. This is the only file which is synced with GitHub, to allow for multi-person collaboration. See [[Architecture]] for more details. 
 
 ## Responsibility Distribution 
 
