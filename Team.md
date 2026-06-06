@@ -26,7 +26,7 @@ Worked on:
 </tr>
 
 <tr>
-<td width="200" valign="top">
+<td width="200" valign="center">
 <img src="https://media.licdn.com/dms/image/v2/D5603AQECdZZ1KzA8vA/profile-displayphoto-crop_800_800/B56Z4SeBoIJ0AI-/0/1778426325455?e=1782345600&v=beta&t=_yekCjcAvkUPSYa_67hsn1dQ9zKGHVPGezpPmO3CzOs" width="200">
 </td>
 <td valign="top">
@@ -50,7 +50,7 @@ Worked on:
 </tr>
 
 <tr>
-<td width="200" valign="top">
+<td width="200" valign="center">
 <img src="images/member2.jpg" width="200">
 </td>
 <td valign="top">
@@ -71,7 +71,7 @@ Worked on:
 </tr>
 
 <tr>
-<td width="200" valign="top">
+<td width="200" valign="center">
 <img src="images/member2.jpg" width="200">
 </td>
 <td valign="top">
@@ -88,11 +88,31 @@ Worked on:
 
 [LinkedIn](https://www.linkedin.com/in/katieengo/) | [GitHub](https://github.com/kttngo)
 
+<tr>
+<td width="200" valign="center">
+<img src="https://media.licdn.com/dms/image/v2/D5603AQG6c4QNr1K4UA/profile-displayphoto-crop_800_800/B56Z1CHf4eKsAM-/0/1774930755804?e=1782345600&v=beta&t=3uNJU8WraZHPYn8aVpNO6usjuguHHiuwBvSw1fErJI0" width="200">
+</td>
+<td valign="top">
+
+### Ryan Le
+
+_Backend_
+
+I'm an undergraduate at UCSD studying computer science. Working on Manta has taught me valuable skills that go beyond technical ability. My favorite part of the project was seeing everyone's passion and desire to participate to make quality software. I could not have been happier with my team.
+
+Worked on:
+- Helped to research and decide on SoT log architecture, runtime environments, storage checkpoint system, and versioning
+- Implemented a GitHub App that allows semantic-release-bot to bypass branch rulesets and automates versioning on push/merge
+- Wrote unit tests for fetch.js and replay.js
+
+[LinkedIn](https://www.linkedin.com/in/ryanqngle/) | [GitHub](https://github.com/ryanqgle)
+
 </td>
 </tr>
 
+
 <tr>
-<td width="200" valign="top">
+<td width="200" valign="center">
 <img src="images/member2.jpg" width="200">
 </td>
 <td valign="top">
@@ -113,7 +133,7 @@ Worked on:
 </tr>
 
 <tr>
-<td width="200" valign="top">
+<td width="200" valign="center">
 <img src="images/member2.jpg" width="200">
 </td>
 <td valign="top">
@@ -134,7 +154,7 @@ Worked on:
 </tr>
 
 <tr>
-<td width="200" valign="top">
+<td width="200" valign="center">
 <img src="images/member2.jpg" width="200">
 </td>
 <td valign="top">
@@ -155,7 +175,7 @@ Worked on:
 </tr>
 
 <tr>
-<td width="200" valign="top">
+<td width="200" valign="center">
 <img src="images/member2.jpg" width="200">
 </td>
 <td valign="top">
@@ -176,7 +196,7 @@ Worked on:
 </tr>
 
 <tr>
-<td width="200" valign="top">
+<td width="200" valign="center">
 <img src="images/member2.jpg" width="200">
 </td>
 <td valign="top">
@@ -197,28 +217,7 @@ Worked on:
 </tr>
 
 <tr>
-<td width="200" valign="top">
-<img src="images/member2.jpg" width="200">
-</td>
-<td valign="top">
-
-### Name
-
-_Role_
-
-Bio
-
-Worked on:
-- X
-- Y
-
-[LinkedIn]() | [GitHub]()
-
-</td>
-</tr>
-
-<tr>
-<td width="200" valign="top">
+<td width="200" valign="center">
 <img src="images/member2.jpg" width="200">
 </td>
 <td valign="top">
