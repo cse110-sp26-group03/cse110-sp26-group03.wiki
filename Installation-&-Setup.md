@@ -18,22 +18,13 @@ Manta is a locally stored issue tracker that syncs with your team through GitHub
 
 ## Installation
 
-**Option 1 - Install from npm (recommended):**
+**Install from npm:**
 
 ```bash
 bun install -g manta-it
 ```
 
-**Option 2 - Install from source:**
-
-```bash
-git clone https://github.com/cse110-sp26-group03/cse110-sp26-group03.git
-cd cse110-sp26-group03
-bun install
-bun link
-```
-
-Both options make the `mt` command available anywhere on your machine.
+The `mt` command available anywhere on your machine.
 
 ## First-time setup
 
