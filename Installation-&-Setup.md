@@ -4,17 +4,17 @@ Manta is a locally stored issue tracker that syncs with your team through GitHub
 
 ## Requirements
 
-- **Bun** - Manta runs on [Bun](https://bun.sh), not Node. Install it with:
+**Bun** - Manta runs on [Bun](https://bun.sh), not Node. Install it with:
 
-  ```bash
-  curl -fsSL https://bun.sh/install | bash
-  ```
+```bash
+curl -fsSL https://bun.sh/install | bash
+```
 
-  Restart your shell, then verify:
+Restart your shell, then verify:
 
-  ```bash
-  bun --version
-  ```
+```bash
+bun --version
+```
 
 ## Installation
 
