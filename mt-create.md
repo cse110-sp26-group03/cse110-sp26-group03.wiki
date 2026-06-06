@@ -29,7 +29,7 @@ mt create "title" [--desc <text>] [--priority <p0-p9>] [--status <status>] [--ty
 
 ---
 
-## Example(s)
+## Examples
 **Create an issue with just a title:**
 ```bash
 mt create "Fix frontend bug"
