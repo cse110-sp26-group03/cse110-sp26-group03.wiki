@@ -80,11 +80,11 @@ Worked on:
 
 _Frontend & Documentation_
 
-I am currently studying Mathematics-Computer Science at UCSD with a minor in Cognitive Science. My favorite part of this project was helping shape Manta from an early prototype into something the entire team is proud of. Along the way, I met amazing people and grew as a developer!
+I am currently studying Mathematics-Computer Science at UCSD with a minor in Cognitive Science. My favorite part of working on Manta was contributing to its evolution from an early prototype into something the whole team is proud of. Beyond the technical experience, I had the opportunity to collaborate with incredible people and gain valuable insights along the way.
 
 Worked on:
-- Frontend development across the CLI pipeline
-- Project documentation including architecture diagrams, MVP specifications, and an agent reference guide
+- Contributed to frontend development across the CLI pipeline and user experience
+- Developed project documentation, including architecture diagrams, MVP specifications, and an agent reference guide
 
 [LinkedIn](https://www.linkedin.com/in/katieengo/) | [GitHub](https://github.com/kttngo)
 
