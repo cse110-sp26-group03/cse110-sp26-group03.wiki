@@ -129,7 +129,7 @@ Worked on:
 - Setup JSDoc output file to see functions in documented HTML
 - Created unit tests for backend
 
-[LinkedIn](www.linkedin.com/in/david-tanioka-t7) | [GitHub](https://github.com/TaDavid7)
+[LinkedIn](https://www.linkedin.com/in/david-tanioka-t7) | [GitHub](https://github.com/TaDavid7)
 
 </td>
 </tr>
