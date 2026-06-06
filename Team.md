@@ -1,4 +1,4 @@
-Thank you for checking out **Manta**! 
+## # Thank you for checking out **Manta**! 
 
 StringRays is a team of 11 student developers assigned by CSE 110 and brought together by our shared passion for building robust, well-engineered software. Here is a little more about each of us:
 
@@ -117,17 +117,19 @@ Worked on:
 </td>
 <td valign="top">
 
-### Name
+### David Tanioka
 
-_Role_
+_Backend_
 
-Bio
+I am currently a 2nd year undergraduate student at UCSD studying computer science. This project has taught me so much from working in a team, keeping consistent ADRs/documentation, and writing comments to real code. I definitely enjoyed getting to know my fellow peers and for the time I've had with them this quarter 
 
 Worked on:
-- X
-- Y
+- Helped backend error formatting
+- Built the structure for the CI pipeline, with linting, testing, and JSDoc
+- Setup JSDoc output file to see functions in documented HTML
+- Created unit tests for backend
 
-[LinkedIn]() | [GitHub]()
+[LinkedIn](www.linkedin.com/in/david-tanioka-t7) | [GitHub](https://github.com/TaDavid7)
 
 </td>
 </tr>
