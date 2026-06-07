@@ -26,6 +26,12 @@ mt create "My First Issue" --p p2 --assignee "Steve"
 
 # View issues
 mt view
+
+# Remember to add the .db files to the .gitignore
+echo ".manta/*.db
+.manta/*.db-journal
+.manta/*.db-wal
+.manta/*.db-shm" >> .gitignore
 ```
 Click to view all manta commands [here](https://github.com/cse110-sp26-group03/cse110-sp26-group03/wiki/User-Guide)
 
