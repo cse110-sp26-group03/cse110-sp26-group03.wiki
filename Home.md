@@ -31,7 +31,7 @@ Click to view all manta commands [here](https://github.com/cse110-sp26-group03/c
 
 ## Quick Links
 
-[quick setup guide](Installation-&-Setup)
+[full setup guide](Installation-&-Setup)
 
 [github repository](https://github.com/cse110-sp26-group03/cse110-sp26-group03)
 
