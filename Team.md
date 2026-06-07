@@ -161,15 +161,17 @@ Worked on:
 </td>
 <td valign="top">
 
-### Name
+### Nathan Lin
 
-_Role_
+_Backend_
 
-Bio
+I am a 3rd year computer science undergraduate pursuing a Bachelor's degree at the University of California, San Diego (UCSD). My goal was to become more comfortable with efficient communication in a team. As the quarter, and project, progressed, I gained a greater appreciation for the sociotechnical aspect of software engineering and saw firsthand how our communications and early documentation was major player in our team's success. This growth would not have been possible without the support of each member of the Stringrays.
 
 Worked on:
-- X
-- Y
+- Early mapping for Manta, and how parts of our program will function and communicate
+- Set up code formatters and other CI tools with the team to ensure consistency in our codebase
+- Recorded crucial architectural decisions regarding CI and backend components through ADRS.
+- Wrote tests for event.js 
 
 [LinkedIn]() | [GitHub]()
 
