@@ -24,7 +24,7 @@ bun --version
 bun install -g manta-it
 ```
 
-The `mt` command available anywhere on your machine.
+The `mt` command is now available anywhere on your machine.
 
 ## First-time setup
 
