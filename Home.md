@@ -27,7 +27,7 @@ mt create "My First Issue" --p p2 --assignee "Steve"
 # View issues
 mt view
 
-# Remember to add the .db files to the .gitignore
+# If you are working in a repository, remember to add the .db files to the .gitignore
 echo ".manta/*.db
 .manta/*.db-journal
 .manta/*.db-wal
