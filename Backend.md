@@ -20,5 +20,4 @@ Writing to the log is purely appending. This makes every action run in O(1) rega
 
 ## SQLite 
 
-doesn't have to be this structure, just explain key files and key ADR concepts. 
 Manta uses a SQLite database as a local storage that enables fast querying. Each developer will have their own SQLite database that lives on their computer in the `.manta` directory and the SQLite database will never be pushed to the GitHub repository. Once the JSONL file is pulled and synced, Manta will query all of the data required for each command from the database.
