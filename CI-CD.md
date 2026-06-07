@@ -1,10 +1,18 @@
 ## CI 
 
+Our repo goes through a series of tests, linters, stylers, and documentation steps before getting merged into main. With over 10 collaborators making changes to a repo, our first priority was making sure that bugged code is not being pushed, the code is styled the same across files, and that everything is documented.
+
 ### prettier
+We are using prettier to style all our JS code at every push and pull request to main. See ```.prettierrc``` for our prettier settings.
 
 ### e2e and unit tests
+We wrote an extensive set of tests across our frontend and backend scripts, all in the tests/ directory. On every push and pull request to main, our entire test suite gets called to ensure all tests still pass before committing changes to main.
 
 ### linter, etc
+We are using ESLint as our codebase linter. On every push and pull request to main, our linter gets called to ensure no bugs are in the JS code. Configuration for ESLint cant be found at ```eslint.config.js```
+
+### JSDoc
+We are using JSDoc to annotate our JS files and automatically generate HTML documentation websites to make it as easy as possible for our devs and new devs to understand our codebase. Configurations can be found in ```jsdoc.json```
 
 ## CD
 
