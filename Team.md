@@ -173,14 +173,14 @@ Worked on:
 - Recorded crucial architectural decisions regarding CI and backend components through ADRS.
 - Wrote tests for event.js 
 
-[LinkedIn]() | [GitHub]()
+[LinkedIn](https://www.linkedin.com/in/nathan-lin-9a7390383/) | [GitHub](https://github.com/n8l1n)
 
 </td>
 </tr>
 
 <tr>
 <td width="200" valign="center">
-<img src="images/member2.jpg" width="200">
+<img src="https://ca.slack-edge.com/T0AQX5CLMNK-U0ARAHBF3HU-e65e8a0c8b17-512" width="200">
 </td>
 <td valign="top">
 
