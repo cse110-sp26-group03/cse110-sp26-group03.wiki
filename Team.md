@@ -140,17 +140,17 @@ Worked on:
 </td>
 <td valign="top">
 
-### Name
+### TianLin Zhao
 
-_Role_
+_Backend_
 
-Bio
+I am I am currently studying Computer Science at UCSD. This is a valuable experience for me to work with a big team and learning how people do a large project. I am proud of being a member of our team and we make a great work.
 
 Worked on:
-- X
-- Y
+- Build the database 
+- Build and help some logics for storge and replay 
 
-[LinkedIn]() | [GitHub]()
+[LinkedIn](https://www.linkedin.com/in/tianlz/) | [GitHub](https://github.com/EveningPiao)
 
 </td>
 </tr>
