@@ -153,3 +153,15 @@ Your issue history lives in git. Since `.manta/manta.jsonl` is committed alongsi
 ```
 
 Your agent can read `.manta/manta.jsonl` directly to inspect the raw event history if needed. Each line is a JSON object describing one event (create, update, or delete).
+
+---
+
+## Related pages
+
+- [mt init](mt-init) — set up Manta in your repo for the first time
+- [mt create](mt-create) — create a new issue
+- [mt update](mt-update) — update an existing issue
+- [mt close](mt-close) — close an issue
+- [mt delete](mt-delete) — delete an issue
+- [mt view](mt-view) — list or view issues
+- [mt sync](mt-sync) — sync your local cache after a git pull
