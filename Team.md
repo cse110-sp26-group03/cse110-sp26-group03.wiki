@@ -180,7 +180,7 @@ Worked on:
 
 <tr>
 <td width="200" valign="center">
-<img src="images/member2.jpg" width="200">
+<img src="[images/member2.jpg](https://github.com/cse110-sp26-group03/cse110-sp26-group03/blob/main/assets/portraits/humza.jpg)" width="200">
 </td>
 <td valign="top">
 
