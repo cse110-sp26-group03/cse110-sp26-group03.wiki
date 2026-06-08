@@ -72,7 +72,7 @@ Worked on:
 
 <tr>
 <td width="200" valign="center">
-<img src="images/member2.jpg" width="200">
+<img src="https://github.com/user-attachments/assets/3d664b0e-9b00-4f76-8572-99c8b1d318ef" width="200"/>
 </td>
 <td valign="top">
 
