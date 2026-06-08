@@ -8,7 +8,7 @@ Lists issues, or shows the full detail of a single issue.
 
 Both the list and detail views open in the terminal's alternate screen when run in a TTY: use the left/right arrow keys to move between pages, and press **ESC** to return to your shell.
 
-`mt view` reads from the local SQLite cache (`.manta/manta.db`) only — it does not replay the event log. If you have recently run `git pull`, run `mt sync` first so the cache reflects your teammates' latest changes.
+Before reading, `mt view` automatically syncs the local SQLite cache (`.manta/manta.db`) from the JSONL event log, just like the write commands do. This means it always reflects the latest committed issues — including teammates' changes pulled in via `git pull` — so you never need to run `mt sync` manually first. The sync is cheap when nothing has changed (the log hash matches the stored checkpoint, so replay is skipped).
 
 ---
 
@@ -115,5 +115,5 @@ Press ESC to exit
 - Both the full ID (`manta-t4pd`) and the short suffix (`t4pd`) are accepted when viewing a single issue.
 - Closed issues are excluded by default. Use `--all` or `--status closed` to see them.
 - The list and detail views use the terminal's alternate screen in a TTY. Use the arrow keys to page through the list, and press **ESC** to exit.
-- `mt view` only reads the SQLite cache; it does not run a sync. After a `git pull` that changes `.manta/manta.jsonl`, run `mt sync` first (or any write command) so the cache is up to date.
+- `mt view` syncs the SQLite cache from the JSONL log before reading, so it always reflects the latest committed issues (including changes pulled in via `git pull`) — you do not need to run `mt sync` first.
 - You can filter by `status`, `priority`, `type`, `assignee`, and `createdBy`, but not by `title` or `description`.
