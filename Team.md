@@ -208,16 +208,14 @@ Worked on:
 
 ### Ike Okoye
 
-_Frontend_
+_Frontend (+ Backend)_ 
 
-I am currently a third year studying Mathematics–Computer Science at UCSD, and I gravitate toward the frontend because I like working on the parts of software people actually touch. My favorite part of Manta was getting to take pieces of the CLI from an idea to working code, even when it meant a lot of back-and-forth to get the details right. I also came away with a real appreciation for how much a project like this depends on the team communicating well, and I'm grateful I got to work with the people I did.
+I am currently a third year studying Mathematics–Computer Science at UCSD. Going into Manta I knew I wanted experience on both the backend and the frontend, and I got to do exactly that, even if most of my work landed on the frontend. More than anything, this was my first real taste of working as part of a software engineering team, and learning how to build something alongside other people is what made the experience stick with me. My biggest takeaway from Manta was how much the process matters — taking the time to map things out before jumping into code made everything that came after it go a lot smoother. I'm also really grateful for my group. Everyone was dependable and pulled their own weight, and it made a huge difference knowing I could count on the people around me.
 
 Worked on:
-- Single-handedly wrote the CLI command **parser** (`parser.js`), the part that reads a typed command into a structured form
-- Designed and wrote most of the **validation** process (`validation.js`), which checks a command for mistakes before it runs
-- Designed the `mt view` process end-to-end — wrote all of the read-only database **fetch** logic (`fetch.js`) and contributed to the terminal **display** (`display.js`)
-- Wrote several CLI commands outright and contributed to others (`mt view`, `mt sync`, `mt help`, and `mt clear`), including the confirmation prompts that guard `mt clear` and `mt delete`
-- Documented key design decisions in ADRs (ADR-007 data-driven flag validation, ADR-009 `mt view` fetch & display) and helped keep the team's documentation up to date
+- Wrote the CLI command **parser** (`parser.js`) and most of the **validation** layer (`validation.js`) that reads and checks a typed command before it runs
+- Designed the `mt view` process end-to-end, writing all of the database **fetch** logic (`fetch.js`) and contributing to the terminal **display** (`display.js`)
+- Built and contributed to several CLI commands (`mt view`, `mt sync`, `mt help`, `mt clear`) and authored key design decisions in ADR-007 and ADR-009
 
 [LinkedIn](https://www.linkedin.com/in/ike-okoye/) | [GitHub](https://github.com/ikeywikey)
 
