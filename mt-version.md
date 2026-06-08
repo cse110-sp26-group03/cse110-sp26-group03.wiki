@@ -13,9 +13,6 @@ mt version
 ```
 
 `mt version` takes no positional arguments and no flags. Passing anything is an error.
-
-> **Note:** `mt --version` is not supported. Use the `mt version` subcommand.
-
 ---
 
 ## Examples
