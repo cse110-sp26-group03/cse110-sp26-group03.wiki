@@ -29,7 +29,7 @@ Please review the entire contribution guide, but here are a few key conventions 
 
 1. Commits _must_ follow the format of `type: short description` where `<type>!`, `feat`, `fix` will automatically trigger a release. See the contribution guide for other allowed types. 
 2. Branches must follow the naming convention of `type/short-description`. All commits must be made through a branch and PR'd to main. _no direct commits to main!_
-3. All code must be commented and annotated with JSDocs and appropriate comments/documentation as needed. Use other files as reference.
+3. All code must be commented and annotated with JSDocs and appropriate comments/documentation as needed. 
 4. All ADRs must follow the template in `CONTRIBUTING.md` and be descriptive.
 5. We use GitHub Issues to track team responsibilities. Follow the template found in `CONTRIBUTING.md` when creating issues. Make sure to mark issues as closed when completed and delete branches after merging. 
 
