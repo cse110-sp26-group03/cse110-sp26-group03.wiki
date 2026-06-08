@@ -75,7 +75,7 @@ Worked on:
 
 <tr>
 <td width="200" valign="center">
-<img src="https://github.com/user-attachments/assets/3d664b0e-9b00-4f76-8572-99c8b1d318ef" width="200"/>
+<img src="https://github.com/user-attachments/assets/b0078b36-345c-4db6-9868-825ae5fef46e" width="200"/>
 </td>
 <td valign="top">
 
