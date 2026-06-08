@@ -81,13 +81,14 @@ Worked on:
 
 ### Katie Ngo
 
-_Frontend & Documentation_
+_Frontend_
 
 I am currently studying Mathematics-Computer Science at UCSD with a minor in Cognitive Science. My favorite part of working on Manta was contributing to its evolution from an early prototype into something the whole team is proud of. Beyond the technical experience, I had the opportunity to collaborate with incredible people and gain valuable insights along the way.
 
 Worked on:
-- Contributed to frontend development across the CLI pipeline and user experience
-- Developed project documentation, including architecture diagrams, MVP specifications, and an agent reference guide
+- Implemented the interactive paginated `mt view` list display in `display.js`
+- Co-developed `event.js` for event object construction across the CLI pipeline
+- Developed project documentation, including user flow and architecture diagrams, MVP specifications, and an agent reference guide
 
 [LinkedIn](https://www.linkedin.com/in/katieengo/) | [GitHub](https://github.com/kttngo)
 
