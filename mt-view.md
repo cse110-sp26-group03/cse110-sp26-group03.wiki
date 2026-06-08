@@ -86,10 +86,12 @@ g1xy    issue 1                                  open        p0        task    -
 z1t9    issue 3                                  open        p1        bug     ikey        ikey
 n1vm    issue 2                                  open        p1        task    -           ikey
 
-< prev.    next >
-Page 1 of 2
+                                       < prev.    next >
+                                          Page 1 of 2
 
 Press ESC to exit
+***
+
 ```
 
 **Detail view** (`mt view manta-t4pd`):
