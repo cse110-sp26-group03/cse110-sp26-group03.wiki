@@ -14,11 +14,16 @@ StringRays is a team of 11 student developers assigned by CSE 110 and brought to
 
 _Co-Lead_
 
-I am currently studying Computer Science at UCSD with a minor in Marketing. I'm most interested in branding and computer-human interactions. My favorite part of being on this project was learning how to lead a team in Agile development and overall help support the team in coming together and producing something that we are all passionate about! 
+I am currently studying Computer Science at UC San Diego with a minor in Marketing. I'm particularly interested in the intersection of technology, design, and how people interact with software.
+
+Being part of StringRays was one of the most rewarding experiences I've had in college so far. Beyond building the product itself, I enjoyed helping a large team stay organized, aligned, and excited about what we were creating. Watching Manta grow from an initial idea into a fully functioning tool taught me a lot about leadership, communication, and the collaborative side of software engineering. I'm incredibly proud of what our team accomplished together and grateful to have worked alongside such talented people!
 
 Worked on:
-- Github Administration, code reviews, team meetings, etc. 
-- Managed frontend team (assigned tasks + handled direction)
+
+- Co-led project planning, sprint organization, and team coordination
+- Managed GitHub administration, code reviews, and development workflows
+- Led frontend direction and task delegation across the frontend team
+- Helped maintain project documentation, architecture decisions, and team processes
 
 [LinkedIn](https://www.linkedin.com/in/angel-wan-035a75380/) | [GitHub](https://github.com/19tangerines)
 
