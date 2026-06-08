@@ -59,9 +59,14 @@ mt view --priority p1
 mt view --type bug --assignee ikey
 ```
 
-**Include closed issues:**
+**Show all issues, including closed ones:**
 ```bash
 mt view --all
+```
+
+**Show only closed issues:**
+```bash
+mt view --status closed
 ```
 
 **Using shorthand flags:**
