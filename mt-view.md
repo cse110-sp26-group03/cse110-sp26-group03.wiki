@@ -62,7 +62,6 @@ mt view --type bug --assignee ikey
 **Include closed issues:**
 ```bash
 mt view --all
-mt view --all --status closed
 ```
 
 **Using shorthand flags:**
