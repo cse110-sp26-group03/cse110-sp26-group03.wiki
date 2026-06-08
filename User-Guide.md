@@ -48,7 +48,7 @@ That's the whole loop: **create → view → update → close**.
 
 - **Issue IDs look like `manta-h3kp`.** Anywhere an ID is expected, you can use the full ID or just the short suffix (`h3kp`) — Manta adds the `manta-` prefix for you.
 - **Most flags have a short alias, and both use two dashes.** For example `--priority` and `--p` are the same flag. `--type` and `--all` have no short form. (See any command page for its flag table.)
-- **Quotes around values are optional.** `mt create Fix the bug` and `mt create "Fix the bug"` do the same thing — but quoting is clearer when a value has spaces.
+- **Quotes around values are usually optional, but required for special characters.** `mt create Fix the bug` and `mt create "Fix the bug"` do the same thing. But your shell will choke on characters like `#`, `&`, `|`, `*`, `$`, `(`, `)`, `<`, `>`, and `;` unless the value is quoted — so `mt create "Fix bug #42 (login)"` needs the quotes. When in doubt, quote it.
 - **Your data lives in `.manta/`:**
   - `manta.jsonl` — the append-only event log. This is the source of truth and is committed to git.
   - `manta.db` — a local SQLite cache for fast reads. It's gitignored and rebuilt automatically, so it's safe to delete.
