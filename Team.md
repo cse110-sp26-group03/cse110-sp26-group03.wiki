@@ -202,7 +202,7 @@ Worked on:
 
 <tr>
 <td width="200" valign="center">
-<img src="images/member2.jpg" width="200">
+<img width="200" height="200" alt="profile" src="https://github.com/user-attachments/assets/5b40f463-262e-4cbd-8608-866563d9b2b7" />
 </td>
 <td valign="top">
 
