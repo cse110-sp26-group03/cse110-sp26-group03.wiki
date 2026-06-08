@@ -2,13 +2,13 @@
 
 Our repo goes through a series of tests, linters, stylers, and documentation steps before getting merged into main. With over 10 collaborators making changes to a repo, our first priority was making sure that bugged code is not being pushed, the code is styled the same across files, and that everything is documented.
 
-### prettier
+### Prettier
 We are using prettier to style all our JS code at every push and pull request to main. See ```.prettierrc``` for our prettier settings.
 
-### e2e and unit tests
+### E2E and Unit Tests
 We wrote an extensive set of tests across our frontend and backend scripts, all in the tests/ directory. On every push and pull request to main, our entire test suite gets called to ensure all tests still pass before committing changes to main.
 
-### linter, etc
+### Linter
 We are using ESLint as our codebase linter. On every push and pull request to main, our linter gets called to ensure no bugs are in the JS code. Configuration for ESLint cant be found at ```eslint.config.js```
 
 ### JSDoc
@@ -38,10 +38,14 @@ When a commit message contains a type that warrants a version bump, it will be u
 
 Upon pushes/merges to `main`, the versioning will be bumped in GitHub Tags, `package.json`, and in `CHANGELOG.md`. Types not warranting version bumps will not update the version, but will be added to the changelog upon a push/merge that bumps the version.
 
-In any case, you may need to understand how the GitHub App communicates with semantic-release-bot. 
+### semantic-release-bot
 
-Holistically, GitHub generates a secret token which is passed between the App and semantic-release-bot that allows the app to bypass the ruleset in `main` and to push changelog and version updates straight to `main` on the bot's behalf.
+semantic-release-bot is a Github App (a bot account) that handles automatically updating the npm publish, versioning, and changelog. 
 
-### automatic publishes 
+The workflow is as follows:
 
-any layout, just ideas. make sure to go over each as if you're onboarding a new dev.
+1. Workflow triggers on merge to main, commit messages analyzed
+2. detects `feat`, `fix`, or `<type>!` (breaking change), calculates new version
+3. uses `NPM_TOKEN` to publish new version to npm
+4. commit back version bump + changelog entry using `RELEASE_APP_ID` & `RELEASE_APP_PRIVATE_KEY` _(note: app bypass rules allow direct commit to main w/o PR)_
+5. create GitHub release 
