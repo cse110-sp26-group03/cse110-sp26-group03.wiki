@@ -1,14 +1,12 @@
-## Manta (`mt`)
+## User Guide
 
-Manta is a git-native issue tracker that lives inside your repo. Issues are stored as a plain event log under `.manta/` and committed alongside your code, so your whole team shares the same issues through normal `git pull` / `git push` — no separate server or account needed.
-
-Every command is run through the `mt` CLI:
+Everything you do in Manta runs through the `mt` CLI:
 
 ```
 mt <command> [arguments] [flags]
 ```
 
-New here? Jump to the [Quick Start](#quick-start), then skim the [Command Cheatsheet](#command-cheatsheet). Click any command name for its full page.
+Run through the [Quick Start](#quick-start), then skim the [Command Cheatsheet](#command-cheatsheet). Click any command name for its full page.
 
 ---
 
