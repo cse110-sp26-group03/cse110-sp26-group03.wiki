@@ -206,17 +206,20 @@ Worked on:
 </td>
 <td valign="top">
 
-### Name
+### Ike Okoye
 
-_Role_
+_Frontend_
 
-Bio
+I am currently a third year studying Mathematics–Computer Science at UCSD, and I gravitate toward the frontend because I like working on the parts of software people actually touch. My favorite part of Manta was getting to take pieces of the CLI from an idea to working code, even when it meant a lot of back-and-forth to get the details right. I also came away with a real appreciation for how much a project like this depends on the team communicating well, and I'm grateful I got to work with the people I did.
 
 Worked on:
-- X
-- Y
+- Single-handedly wrote the CLI command **parser** (`parser.js`), the part that reads a typed command into a structured form
+- Designed and wrote most of the **validation** process (`validation.js`), which checks a command for mistakes before it runs
+- Designed the `mt view` process end-to-end — wrote all of the read-only database **fetch** logic (`fetch.js`) and contributed to the terminal **display** (`display.js`)
+- Wrote several CLI commands outright and contributed to others (`mt view`, `mt sync`, `mt help`, and `mt clear`), including the confirmation prompts that guard `mt clear` and `mt delete`
+- Documented key design decisions in ADRs (ADR-007 data-driven flag validation, ADR-009 `mt view` fetch & display) and helped keep the team's documentation up to date
 
-[LinkedIn]() | [GitHub]()
+[LinkedIn](https://www.linkedin.com/in/ike-okoye/) | [GitHub](https://github.com/ikeywikey)
 
 </td>
 </tr>
