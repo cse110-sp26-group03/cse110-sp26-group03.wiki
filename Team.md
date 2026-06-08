@@ -1,4 +1,4 @@
-## # Thank you for checking out **Manta**! 
+## Thank you for checking out **Manta**! 
 
 StringRays is a team of 11 student developers assigned by CSE 110 and brought together by our shared passion for building robust, well-engineered software. Here is a little more about each of us:
 
