@@ -1,0 +1,1 @@
+## How to Use Manta with an AI Agent (claude, copilot, etc)
