@@ -48,6 +48,11 @@ Synced successfully.
 Already up to date; no new events to sync.
 ```
 
+**When no JSONL log exists yet (nothing to sync):**
+```
+No JSONL file found; no updates were made.
+```
+
 **When given unexpected arguments:**
 ```
 Unexpected argument(s) detected - 'mt sync' should be called with no arguments.
