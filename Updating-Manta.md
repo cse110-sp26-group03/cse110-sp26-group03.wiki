@@ -1,0 +1,1 @@
+## How to update Manta to new releases
