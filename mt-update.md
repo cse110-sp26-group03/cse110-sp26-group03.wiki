@@ -48,7 +48,7 @@ mt update h3kp --status in_progress
  
 **Using shorthand flags:**
 ```bash
-mt update manta-h3kp -s in_progress -p p1
+mt update manta-h3kp --s in_progress --p p1
 ```
 
 ---
