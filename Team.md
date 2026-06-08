@@ -14,9 +14,7 @@ StringRays is a team of 11 student developers assigned by CSE 110 and brought to
 
 _Co-Lead_
 
-I am currently studying Computer Science at UC San Diego with a minor in Marketing. I'm particularly interested in the intersection of technology, design, and how people interact with software.
-
-Being part of StringRays was one of the most rewarding experiences I've had in college so far. Beyond building the product itself, I enjoyed helping a large team stay organized, aligned, and excited about what we were creating. Watching Manta grow from an initial idea into a fully functioning tool taught me a lot about leadership, communication, and the collaborative side of software engineering. I'm incredibly proud of what our team accomplished together and grateful to have worked alongside such talented people!
+I am currently studying Computer Science at UC San Diego with a minor in Marketing. I'm particularly interested in the intersection of technology, design, and how people interact with software. Being part of StringRays was one of the most rewarding experiences I've had in college so far. Beyond building the product itself, I enjoyed helping a large team stay organized, aligned, and excited about what we were creating. I'm incredibly proud of what our team accomplished together and grateful to have worked alongside such talented people!
 
 Worked on:
 
