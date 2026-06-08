@@ -1,5 +1,3 @@
-# `mt view`
-
 ## What it does
 
 Lists issues, or shows the full detail of a single issue.
