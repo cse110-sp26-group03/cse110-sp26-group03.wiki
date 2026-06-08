@@ -1,5 +1,3 @@
-
-
 ## What it does
 
 Rebuilds the local SQLite cache (`.manta/manta.db`) from the JSONL event log (`.manta/manta.jsonl`).
