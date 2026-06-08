@@ -91,4 +91,4 @@ create, update, close, delete, version, view, sync, init, migrate, clear, help
 - `mt help <command>` opens `https://.../wiki/mt-<command>` in your default browser (`start` on Windows, `open` on macOS, `xdg-open` elsewhere). The browser launches as a detached process, so `mt` exits immediately. If no browser can be opened, the printed URL is the fallback.
 - The command name is validated against the known command list, so `mt help notacommand` errors out instead of opening a dead link.
 - `mt help` takes only a command name — no flags. You can request help for one command at a time.
-- `mt --help` is not supported; use the `mt help` subcommand.
+- `mt --help` is not supported; use `mt help`.
