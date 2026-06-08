@@ -39,5 +39,5 @@ Unexpected argument(s) detected - 'mt version' should be called with no argument
 ## Notes
 
 - The version is read from `package.json` at runtime, so it always matches the installed build.
-- `mt version` is a subcommand, not a flag — `mt --version` and `mt -v` are not recognized.
+- `mt version` is its own command, not a flag — `mt --version` and `mt -v` are not recognized.
 - The exact number shown depends on the version you have installed; `1.9.0` above is just an example.
