@@ -1,5 +1,3 @@
-# `mt migrate`
-
 ## What it does
 
 Imports issues from a [Beads](https://github.com/steveyegge/beads) JSONL export into Manta.
