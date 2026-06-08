@@ -16,12 +16,12 @@ mt create "title" [--desc <text>] [--priority <p0-p9>] [--status <status>] [--ty
  
 | Flag | Short | Description | Default |
 |---|---|---|---|
-| `--title` | `-t` | Issue title (max 50 chars) | required |
-| `--desc` | `-d` | Longer description (max 512 chars) | empty |
-| `--priority` | `-p` | Priority level: `p0`–`p9` (p0 = highest) | `p5` |
-| `--status` | `-s` | Initial status: `open`, `in_progress` | `open` |
+| `--title` | `--t` | Issue title (max 50 chars) | required |
+| `--desc` | `--d` | Longer description (max 512 chars) | empty |
+| `--priority` | `--p` | Priority level: `p0`–`p9` (p0 = highest) | `p5` |
+| `--status` | `--s` | Initial status: `open`, `in_progress` | `open` |
 | `--type` | — | Type: `bug`, `feature`, `task`, `docs`, `store` | `task` |
-| `--assignee` | `-a` | Who is working on this issue (letters only) | empty |
+| `--assignee` | `--a` | Who is working on this issue (letters only) | empty |
  
 > **Note:** quotes around the title are optional. `mt create Fix frontend bug` and `mt create "Fix frontend bug"` produce the same result. The same applies to all flag values.
   
