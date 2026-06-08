@@ -4,6 +4,7 @@
 
 * [Home](Home)
 * [Installation & Setup](Installation-&-Setup)
+* [Updating Manta](Updating-Manta)
 
 ## User Documentation
 
