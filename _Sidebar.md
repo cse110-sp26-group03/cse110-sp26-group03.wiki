@@ -19,7 +19,7 @@
     *  [`mt migrate`](mt-migrate)
     *  [`mt version`](mt-version)
     *  [`mt help`](mt-help)
-*  [Using Manta with an AI Agent](Using-Manta-with-an-AI-Agent)
+*  [Manta with an AI Agent](Manta-with-an-AI-Agent)
 
 ## Architecture
 * [Architecture Overview](Architecture)
