@@ -18,12 +18,12 @@ mt update <id> [--title <text>] [--desc <text>] [--priority <p>] [--status <s>] 
  
 | Flag | Short | Description |
 |---|---|---|
-| `--title` | `-t` | New title (max 50 chars) |
-| `--desc` | `-d` | New description (max 512 chars) |
-| `--priority` | `-p` | New priority: `p0`–`p9` |
-| `--status` | `-s` | New status: `open`, `in_progress`, `blocked`, `closed` |
+| `--title` | `--t` | New title (max 50 chars) |
+| `--desc` | `--d` | New description (max 512 chars) |
+| `--priority` | `--p` | New priority: `p0`–`p9` |
+| `--status` | `--s` | New status: `open`, `in_progress`, `blocked`, `closed` |
 | `--type` | — | New type: `bug`, `feature`, `task`, `docs`, `store` |
-| `--assignee` | `-a` | New assignee (letters only) |
+| `--assignee` | `--a` | New assignee (letters only) |
 
 > **Note:** At least one flag is required in addition to the ID.
 
