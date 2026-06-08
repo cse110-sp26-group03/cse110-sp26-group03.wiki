@@ -1,14 +1,10 @@
 ## How to Use Manta with an AI Agent (claude, copilot, etc)
 
-Manta is designed to work naturally alongside AI agents like Claude Code, Cursor, Copilot, and etc. Since all issue data lives locally in your repo under `.manta/`, an agent can read and act on issues without any extra setup or integration.
- 
-Think of Manta as a tool that helps you manage issues without having to remember every command yourself. Just tell your agent what you need explicitly and it will run the right `mt` command for you.
+Manta is designed to work naturally alongside AI agents like Claude Code, Cursor, Copilot, and etc. Since all issue data lives locally in your repo under `.manta/`, an agent can read and act on issues without any extra setup or integration. Tell your agent what you need explicitly and it will run the right `mt` command for you.
 
 ---
 
 ## How it works
-
-The workflow is simple:
 
 1. **Tell your agent what you need:** you can ask it to create, update, view, or close issues
 2. **The agent runs the right Manta command:** for example, telling your agent "create me an issue called 'Fix frontend bug' with priority p1 and assignee Katie" will have it run:
@@ -130,7 +126,7 @@ Use left/right arrow keys to navigate pages. Press ESC to exit.
 
 ## Tips for working with agents
 
-**Agents can create issues on your instruction.** Just tell your agent what you need. For example, "create me an issue called 'My Issue 1' with priority 5 and assignee Katie" will run the correct `mt create` command for you. Manta is a tool to help you manage issues without having to remember every command yourself.
+**Agents can create issues on your instruction.** Just tell your agent what you need. For example, "create me an issue called 'My Issue 1' with priority 5 and assignee Katie" will run the correct `mt create` command for you.
 
 **Write descriptive issues.** Agents work best when issues have a clear title, a description that explains the context, and a defined scope. Vague issues lead to agents making assumptions.
 
