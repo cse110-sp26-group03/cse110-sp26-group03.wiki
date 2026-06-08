@@ -23,7 +23,7 @@ Each stage **throws on failure**; `index.js` wraps each in a `try/catch`, prints
 | `cli/clear.js` | `mt clear`: truncates the JSONL log (TTY-confirmed). |
 | `cli/migrate.js` | `mt migrate`: imports a Beads JSONL export, then rebuilds the cache. |
 
-`src/storage/fetch.js` (read-only queries for `view`) is the boundary to the backend — see the **Backend** page.
+`src/storage/fetch.js` (read-only queries for `view`) is the boundary to the backend — see the **[[Backend]]** page.
 
 ## Key object structures
 
