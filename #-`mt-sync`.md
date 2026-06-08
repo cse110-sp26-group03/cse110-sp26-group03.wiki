@@ -1,4 +1,4 @@
-# `mt sync`
+
 
 ## What it does
 
