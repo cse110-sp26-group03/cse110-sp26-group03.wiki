@@ -184,17 +184,18 @@ Worked on:
 </td>
 <td valign="top">
 
-### Name
+### Humza Shaikh
 
-_Role_
+_Frontend_
 
-Bio
+I am currently a third year of my Bachelor's for Computer Science at UCSD. I was really looking forward to this project to learn some new skills on the frontend side, but more than that I wanted to learn how to communicate and work in a SWE team. Looking back there is a lot of things I feel I could have done better with but overall I learned a lot from this project, I gained a great appreciation of the SWE techniques we learned in class and really learned the hard work that goes into a project like this. Besides That I met some amazing people and I think we made a really cool product, I am really glad to be part of the Stringrays. 
 
 Worked on:
-- X
-- Y
+- Implemented the Manta CLI view feature and the version command. 
+- Co-developed the validate.js pipeline and created the validation unit functions. 
+- Wrote tests and docs for parser.js, event.js, and init.js. 
 
-[LinkedIn]() | [GitHub]()
+[LinkedIn](www.linkedin.com/in/humzamshaikh) | [GitHub](https://github.com/hushaikh95)
 
 </td>
 </tr>
