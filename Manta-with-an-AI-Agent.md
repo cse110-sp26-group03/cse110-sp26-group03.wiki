@@ -42,7 +42,7 @@ You can ask your agent to create issues on your behalf:
 The agent will run:
 
 ```bash
-mt create "My Issue 1" --priority p5 --assignee Katie"
+mt create "My Issue 1" --priority p5 --assignee Katie
 ```
 
 Or you can create issues yourself directly:
