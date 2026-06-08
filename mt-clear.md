@@ -1,5 +1,3 @@
-# `mt clear`
-
 ## What it does
 
 Erases **every** issue from the log by truncating the JSONL file to zero bytes.
