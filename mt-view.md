@@ -83,7 +83,7 @@ mt view --s in_progress --p p1
 ID      TITLE                                    STATUS      PRIORITY  TYPE    ASSIGNEE    CREATED BY
 ------------------------------------------------------------------------------------------------------
 g1xy    issue 1                                  open        p0        task    -           ikey
-z1t9    issue 3                                  open        p1        bug     ikey      ikey
+z1t9    issue 3                                  open        p1        bug     ikey        ikey
 n1vm    issue 2                                  open        p1        task    -           ikey
 
 < prev.    next >
