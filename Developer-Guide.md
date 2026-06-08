@@ -41,5 +41,5 @@ Related Issue (create one if DNE) -> Create Working Branch -> Make Commits Follo
 
 ## Team Culture
 
-We value communication and collaboration, and want to hear from everyone on the team. If there is anything you are confused, concerned, or curious about, bring it up in any team meeting or in Slack, or even directly reach out to someone for help! We are here to work together to make something we can all feel proud of. ⭐ 
+We value communication and collaboration, and want to hear from everyone on the team. If there is anything you are confused, concerned, or curious about, bring it up in any team meeting or in Slack, or even directly reach out to someone for help. We are here to work together to make something we can all feel proud of!
 
