@@ -47,7 +47,7 @@ mt create "Fix frontend bug" --desc "Users cannot toggle dark mode" --priority p
  
 **Using shorthand flags:**
 ```bash
-mt create "Fix frontend bug" -p p1 -a steve
+mt create "Fix frontend bug" --p p1 --a steve
 ```
 
 ---
