@@ -2,7 +2,7 @@
 
 Prints the installed version of Manta.
 
-`mt version` reads the `version` field from Manta's `package.json` and prints it. It's a quick way to confirm which release you're running. The version follows [SemVer](https://semver.org/) and is managed by the changelog pipeline (see ADR versioning-001).
+`mt version` reads the `version` field from Manta's `package.json` and prints it. It's a quick way to confirm which release you're running. The version follows [SemVer](https://semver.org/) and is managed by the changelog pipeline.
 
 ---
 
