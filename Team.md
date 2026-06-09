@@ -116,9 +116,9 @@ Worked on:
 </tr>
 
 
-<tr>
+
 <td width="200" valign="center">
-<img src="https://github.com/user-attachments/assets/18c5824f-7099-4021-9175-f0d4128d1704" width="200">
+<img src="https://github.com/user-attachments/assets/510eefb3-aa3b-45c4-9c1d-035be171a0bd" width="200">
 </td>
 <td valign="top">
 
