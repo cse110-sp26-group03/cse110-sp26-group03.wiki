@@ -1,4 +1,4 @@
-## Elevator Photos
+
 
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 200px)); gap: 10px;">
 
@@ -12,4 +12,4 @@
 
 </div>
 
-## Slack Moments
+
