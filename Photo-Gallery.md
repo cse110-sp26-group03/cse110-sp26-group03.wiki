@@ -1,3 +1,7 @@
 ## Elevator Photos
 
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 200px)); gap: 10px;">
+<img src="https://github.com/user-attachments/assets/5b06b844-dd79-49c0-bc81-b83f684cb495" alt="05/26"/>
+</div>
+
 ## Slack Moments
