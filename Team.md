@@ -228,7 +228,7 @@ Worked on:
 
 <tr>
 <td width="200" valign="center">
-<img src="images/member2.jpg" width="200">
+<img src="https://github.com/user-attachments/assets/51247bff-4963-4975-b1ee-39055be1730f" width="200"/>
 </td>
 <td valign="top">
 
