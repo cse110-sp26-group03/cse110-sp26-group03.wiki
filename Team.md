@@ -118,9 +118,7 @@ Worked on:
 
 <tr>
 <td width="200" valign="center">
-![IMG_4440](https://github.com/user-attachments/assets/18c5824f-7099-4021-9175-f0d4128d1704)
-
-<img src="images/member2.jpg" width="200">
+<img src="https://github.com/user-attachments/assets/18c5824f-7099-4021-9175-f0d4128d1704" width="200">
 </td>
 <td valign="top">
 
