@@ -54,7 +54,7 @@ Worked on:
 
 <tr>
 <td width="200" valign="center">
-<img src="images/member2.jpg" width="200">
+<img src="https://github.com/user-attachments/assets/1e94afda-9974-460f-9e07-c2bc623fb623" width="200"/>
 </td>
 <td valign="top">
 
@@ -62,11 +62,12 @@ Worked on:
 
 _Frontend & Team Coordinator_
 
-I am currently studying Computer Science at UCSD. My favorite part of this project was learning that great software is built as much by the team as it is by the code. Like any team, we had our share of struggles but working through them and coming out stronger made developing Manta even more rewarding!
+I am currently studying Computer Science at UCSD. My favorite part of this project was learning that great software is built as much by the team as it is by the code. Like any team, we had our share of struggles but working through them and coming out stronger made developing Manta even more rewarding! More than the coding itself, I found the most value in our collaborative process. The documentation, planning, and design work that holds a team together and shapes what gets built was extremely insightful and fun.
 
 Worked on:
-- Bridged frontend and backend by implementing core CLI entry points and package setup
-- Kept the team aligned through meeting coordination, notes, attendance, and video production
+- Implemented the CLI entry pipeline (`index.js`) and `mt init` command (`init.js`), connecting argument parsing, validation, event creation, and database writes across the frontend and backend
+- Authored key frontend architectural decisions in ADR-001, ADR-002, and ADR-003, and helped integrate semantic-release into the GitHub Actions CI/CD pipeline and npm publishing on every merge to main
+- Kept a team of 11 aligned across 10 sprints through meeting coordination, notes, attendance tracking, and video production
 
 [LinkedIn](https://www.linkedin.com/in/scottin/) | [GitHub](https://github.com/scottinp)
 
