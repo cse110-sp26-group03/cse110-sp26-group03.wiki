@@ -232,17 +232,18 @@ Worked on:
 </td>
 <td valign="top">
 
-### Name
+### Natalin Duangpanya
 
-_Role_
+Backend (+ Frontend)
 
-Bio
+Hello, I am a third year Computer Science major minoring in Cognitive Science! What I got out of this project extends beyond technical prowess. Through this course and project, I've grown to appreciate and value the thorough process of software development! My favorite part of this project was definitely working with everyone in the team and seeing our collective efforts come together into a project that we're all proud of! Despite not knowing one another only a few months ago, we have gotten along so well, I truly believe that our team chemistry is rare and unique!
 
 Worked on:
-- X
-- Y
+- Implementing `events.js` for event formatting and logging
+- Assisted with replay logic in `store.js`
+- Authored and assisted with project documentation including several backend ADRs, MVP specifications, and an agent reference guide
 
-[LinkedIn]() | [GitHub]()
+[LinkedIn](https://www.linkedin.com/in/ndpy/) | [GitHub](https://github.com/ndpya)
 
 </td>
 </tr>
