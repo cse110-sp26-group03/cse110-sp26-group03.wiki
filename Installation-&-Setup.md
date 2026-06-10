@@ -41,7 +41,7 @@ echo ".manta/*.db
 .manta/*.db-shm" >> .gitignore
 ```
 
-**Commit `.manta/manta.jsonl` to your repo** so your team can sync issues via `git pull`. The `.db` file is local only and does not need to be committed.
+**Commit `.manta/manta.jsonl` to your repo** so your team can sync issues via `git pull`. The `.db` file is local only and should not be committed.
 
 ### Verify it works
 
