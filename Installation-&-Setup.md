@@ -33,6 +33,14 @@ Once installed, navigate to your project directory and run any `mt` command - Ma
 - `.manta/manta.jsonl` - the durable event log (source of truth)
 - `.manta/manta.db` - a local SQLite cache for fast queries
 
+```
+# If you are working in a repository, remember to add the .db files to the .gitignore
+echo ".manta/*.db
+.manta/*.db-journal
+.manta/*.db-wal
+.manta/*.db-shm" >> .gitignore
+```
+
 **Commit `.manta/manta.jsonl` to your repo** so your team can sync issues via `git pull`. The `.db` file is local only and does not need to be committed.
 
 ### Verify it works
